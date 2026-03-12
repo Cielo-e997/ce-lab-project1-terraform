@@ -1,0 +1,18 @@
+# Terraform local folders
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform lock (opcional en labs)
+.terraform.lock.hcl
+
+# Variables with secrets
+terraform.tfvars
+
+# Logs
+crash.log
+
+# SSH keys
+*.pem
